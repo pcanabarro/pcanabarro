@@ -31,10 +31,6 @@ I'm **Pedro H Canabarro**, Software Engineer focused on **backend** development.
   Free one-click Counter-Strike 2 dedicated server for LAN parties and friends: skins, map veto (BO1/BO3/BO5), knife round, a live scoreboard for the TV and match stats (ADR, HS%, HLTV rating). Windows app built with Electron and TypeScript.  
   👉 https://github.com/pcanabarro/cs2-lan-server-with-skins
 
-- 🔹 **Nitron Server Launcher**  
-  Desktop app to create and manage Minecraft and CS2 game servers, with a wizard-based setup, automatic downloads and no Java install required.  
-  👉 https://github.com/pcanabarro/nitron-launcher
-
 - 🔹 **ETL Kafka Optimization**  
   Optimization of ETL processes using Apache Kafka with producers, consumers, and partitions for scalable data pipelines.  
   👉 https://github.com/pcanabarro/etl-optimization-kafka

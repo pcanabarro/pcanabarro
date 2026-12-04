@@ -19,26 +19,36 @@ I'm **Pedro H Canabarro**, Software Engineer focused on **backend** development.
 
 - 💼 Currently working at **SAP**
 - 💻 Main stack: **Java | Spring Boot | Node.js | SQL | Kafka**
+- 🛠️ Side projects: **TypeScript | Electron | desktop apps and game servers**
 - 🚀 Interested in **system design, clean architecture, performance**
 - 🌍 Based in **Brazil**
 
 ---
 
 ## 📌 Featured Projects
+
+- 🔹 **CS2 LAN Host** [![release](https://img.shields.io/github/v/release/pcanabarro/cs2-lan-server-with-skins?label=release&color=6f8f5c)](https://github.com/pcanabarro/cs2-lan-server-with-skins/releases/latest)  
+  Free one-click Counter-Strike 2 dedicated server for LAN parties and friends: skins, map veto (BO1/BO3/BO5), knife round, a live scoreboard for the TV and match stats (ADR, HS%, HLTV rating). Windows app built with Electron and TypeScript.  
+  👉 https://github.com/pcanabarro/cs2-lan-server-with-skins
+
 - 🔹 **Nitron Server Launcher**  
-  A cross-platform desktop application for creating and managing game servers with an intuitive wizard-based interface.  
-  👉 https://github.com/pcanabarro/nitron-launcher/releases/tag/v1.0.0
+  Desktop app to create and manage Minecraft and CS2 game servers, with a wizard-based setup, automatic downloads and no Java install required.  
+  👉 https://github.com/pcanabarro/nitron-launcher
 
 - 🔹 **ETL Kafka Optimization**  
   Optimization of ETL processes using Apache Kafka with producers, consumers, and partitions for scalable data pipelines.  
   👉 https://github.com/pcanabarro/etl-optimization-kafka
+
+- 🔹 **URL Shortener**  
+  URL shortener built with Java and Spring Boot, with a React front end.  
+  👉 https://github.com/pcanabarro/url_shortener
 
 ---
 
 ## 📫 Contact
 
 - Email: **pcanabarro.dev@gmail.com**
-- LinkedIn: https://linkedin.com/in/pcanabarro_
+- LinkedIn: https://www.linkedin.com/in/pcanabarro/
 
 ---
 

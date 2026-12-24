@@ -6,7 +6,7 @@
 <!-- LINKS -->
 <p align="center">
   <a href="https://instagram.com/pcanabarro_">Instagram</a> •
-  <a href="https://pcanabarro.com">Site</a> •
+  <a href="https://pcanabarro.dev">Portfolio</a> •
   <a href="https://www.linkedin.com/in/pcanabarro/">LinkedIn</a>
 </p>
 
@@ -27,9 +27,13 @@ I'm **Pedro H Canabarro**, Software Engineer focused on **backend** development.
 
 ## 📌 Featured Projects
 
-- 🔹 **CS2 LAN Host** [![release](https://img.shields.io/github/v/release/pcanabarro/cs2-lan-server-with-skins?label=release&color=6f8f5c)](https://github.com/pcanabarro/cs2-lan-server-with-skins/releases/latest)  
-  Free one-click Counter-Strike 2 dedicated server for LAN parties and friends: skins, map veto (BO1/BO3/BO5), knife round, a live scoreboard for the TV and match stats (ADR, HS%, HLTV rating). Windows app built with Electron and TypeScript.  
-  👉 https://github.com/pcanabarro/cs2-lan-server-with-skins
+- 🔹 **PixelLan** [![release](https://img.shields.io/github/v/release/pcanabarro/cs2-lan-server-with-skins?label=release&color=6f8f5c)](https://github.com/pcanabarro/cs2-lan-server-with-skins/releases/latest)  
+  Free one-click Counter-Strike 2 dedicated server for LAN parties and friends: skins, map veto (BO1/BO3/BO5), knife round, a live scoreboard for the TV and match stats (ADR, HS%, HLTV rating). Windows and Linux app built with Electron and TypeScript.  
+  👉 https://pcanabarro.com · https://github.com/pcanabarro/cs2-lan-server-with-skins
+
+- 🔹 **PixelSkins**  
+  Skins site for CS2 servers and the CounterStrikeSharp plugin that puts the skins in the game. Players sign in with Steam, equip knives, gloves and skins, and type `!ws`.  
+  👉 https://skin.pcanabarro.com · https://github.com/pcanabarro/pixelskins
 
 - 🔹 **ETL Kafka Optimization**  
   Optimization of ETL processes using Apache Kafka with producers, consumers, and partitions for scalable data pipelines.  
